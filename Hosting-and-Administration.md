@@ -84,7 +84,7 @@ The full server setup (scripted install, update and rollback, snapshots) is in t
 
 A demo table lets anyone try both the GM and player sides without a password.
 
-- **Try it**: the public demo table's link goes in the project README once HTTPS is set up. Pick **Gamemaster** (no password), or type a name and pick one of the four pre-made runners. Open it again in a private window to play both sides at once.
+- **Try it**: [the live demo table](http://152.228.134.90:8095/t/demo/). Pick **Gamemaster** (no password), or type a name and pick one of the four pre-made runners. Open it again in a private window to play both sides at once.
 - It comes with a warehouse map, a gang to fight, a Matrix host whose devices open the map's doors, and a short scenario in the **Campaign** tab.
 - It is public: everything is visible to other visitors. It is wiped every night, 30 minutes after the last visitor leaves, and at each server restart.
 - On a demo table there are no player PINs, a pre-made runner can be shared by several players, and uploads are limited to small images. The GM assistant, rulebooks, Foundry import, game import and backups, and map library browsing are switched off. Table display links work.
