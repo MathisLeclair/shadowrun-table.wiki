@@ -80,20 +80,9 @@ The **Settings** tab gathers the table-wide options:
 
 ## Table displays (TV, projector, screen in the table)
 
-For in-person games, a shared screen can show the scene the way the players see it. The GM keeps the full view on their laptop and players keep their own devices for sheets and dice.
-
-- In **Settings → Table displays** (*Écrans de table*), click **+ Display link** (*+ Lien d'écran*). Use **Copy** or **Open**, and open the link on the shared screen. There is nothing to log in on that screen: the link is the key. A badge shows whether the screen is connected. Up to 8 links per table.
-- The display shows only what a player could see: no hidden tokens, GM notes, NPC stats, whispers or GM-only rolls. It cannot act on anything.
-- **Vision**: **The whole party** (*Toute l'équipe*, every PC's sight and explored areas) or one character's point of view.
-- **Main pane** and **Second pane**: what the screen shows, from the map, the initiative order, a handout and the latest public rolls, side by side or stacked, with the size of the main pane.
-- **Map rotation** (0/90/180/270°) for a screen lying flat in the table.
-- **Blank screen** (*Écran noir*) while you prepare a reveal.
-- **Initiative strip** (*Bandeau d'initiative*) along the bottom while a combat runs.
-- **Handout on screen** (*Document à l'écran*): only handouts revealed to every player.
-- **Sound**: this screen plays the ambience and sound effects (off by default).
-- On the map, right-click a cell → **Show on the table displays** to centre the screens on that spot.
-- **New link** (*Nouveau lien*) replaces the address (the old one stops working at once). **Delete** disconnects the screen. A dead link shows "This display link is no longer valid".
-- The display page is full screen, keeps the screen awake, and shows a **Full screen** button when the mouse moves. The table's announcement banner shows on it too.
+For in-person games, a **table display** shows the shared scene on a big screen the way the players see it, read-only,
+while the GM keeps the full view and the players keep their own devices. The GM creates the links in **Settings →
+Table displays** (*Écrans de table*). Setups, settings and safety tips: see **[[Table Displays]]**.
 
 ## See also
 
@@ -103,3 +92,4 @@ For in-person games, a shared screen can show the scene the way the players see 
 - [[Combat]]
 - [[Campaign Tools]]
 - [[Hosting and Administration]]
+- [[Table Displays]]

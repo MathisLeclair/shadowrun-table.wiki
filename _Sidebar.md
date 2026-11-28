@@ -3,6 +3,7 @@
 **Start**
 - [[Getting Started]]
 - [[Interface and Table Displays]]
+- [[Table Displays]]
 
 **Characters**
 - [[Character Sheets and Dice]]

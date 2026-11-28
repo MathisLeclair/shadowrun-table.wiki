@@ -28,6 +28,7 @@ developer docs in [`docs/`](https://github.com/MathisLeclair/shadowrun-table/tre
 | [[Gear and Inventory]] | Weapons and ammo, containers, using gear, medkits, drugs and timed effects |
 | [[Combat]] | Bestiary and enemy generator, initiative tracker, attacks, defense and soak, grenades, explosives |
 | [[Vehicles and Drones]] | Control modes, Vehicle Tests, mounted weapons, ramming, chases |
+| [[Table Displays]] | A shared TV, projector or screen in the table showing the map as the party sees it |
 | [[Maps and Vision]] | Live maps, fog of war, line of sight, lights, doors and locks, stealth, the map editor and library |
 | [[The Matrix]] | Decker cockpit, programs, marks, Overwatch, agents, hosts and IC, devices on the map |
 | [[Magic]] | The Magic tab: traditions, drain, spellcasting and sustaining, spirits, the astral, foci, adept powers |
