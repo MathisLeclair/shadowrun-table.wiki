@@ -4,6 +4,9 @@ The **Map** (*Carte*) tab is the live battle map everyone shares. The GM decides
 
 ## The live map
 
+![The GM sees the whole map: lights, NPCs, the cameras' field (GM-only area)](images/map-gm-view.png)
+*The GM sees the whole map: lights, NPCs, the cameras' field (GM-only area).*
+
 ### For the GM
 
 The toolbar at the top of the map (it can be collapsed) holds the table-wide switches:
@@ -40,6 +43,9 @@ In combat, the distance you can move per Combat Turn is limited by your run rate
 
 ## Vision and fog of war
 
+![The same map from a player's side: only what the runners can see is revealed](images/map-player-fog.png)
+*The same map from a player's side: only what the runners can see is revealed.*
+
 Each player sees what their characters can see from their token's cell:
 
 - Walls, closed doors, pillars, machinery and dense trees block sight. Windows, counters, furniture and crates block movement but not sight.
@@ -71,6 +77,9 @@ The GM then decides **Hidden** (*Caché*) or **Spotted** (*Repéré*). A hidden 
 
 ## Building maps
 
+![The map editor: tools and tiles on the left, map settings on the right](images/map-editor.png)
+*The map editor: tools and tiles on the left, map settings on the right.*
+
 The **Maps** tab (GM only) lists the table's maps by folder (e.g. "Act 1"), with search, **+ New map**, duplicate, export and import, delete, and **Show** to display one to players.
 
 A new map can start empty, as an interior (floor surrounded by walls), an exterior, an illustrated map (image plus segment walls) or a copy of a library map. A map's **Matrix host…** button creates the security host of that map, whose cameras, lights and doors become Matrix devices (see [[The Matrix]]). The editor has:
@@ -85,6 +94,9 @@ A new map can start empty, as an interior (floor surrounded by walls), an exteri
 Players can also turn on **Detailed scenery** (*Décor détaillé*) for textured floors and drawn furniture in their own browser.
 
 ## Foundry scenes and the shared map library
+
+![The Maps tab: the table's maps, the one shown to players, the library](images/maps-list.png)
+*The Maps tab: the table's maps, the one shown to players, the library.*
 
 - **Foundry scenes** imported from a Foundry VTT world become maps that keep their artwork, walls, doors and lights. See [[Chummer and Foundry Import]].
 - The **map library** is shared by every table on the server: battle maps (for example Fragmaps you own) with their walls, doors, lights and areas already traced. In **Maps → Library** (*Bibliothèque*) the GM can search by name, place or mood, filter, open a **Preview** with the walls shown, and **Add to this table** (*Ajouter à cette table*).

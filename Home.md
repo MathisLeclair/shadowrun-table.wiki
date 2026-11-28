@@ -12,6 +12,9 @@ This wiki explains **what the app does and how to use it**, feature by feature, 
 work on the code, read [`AGENTS.md`](https://github.com/MathisLeclair/shadowrun-table/blob/main/AGENTS.md) and the
 developer docs in [`docs/`](https://github.com/MathisLeclair/shadowrun-table/tree/main/docs) instead.
 
+![The GM view during a fight: live map with lights and fog, initiative tracker in the dock](images/combat-gm-map-initiative.png)
+*The GM view during a fight: live map with lights and fog, initiative tracker in the dock.*
+
 ## Start here
 
 - [[Getting Started]] — install, start a session, connect players, pick a language.

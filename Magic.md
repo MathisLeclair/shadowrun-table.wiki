@@ -6,6 +6,9 @@ for the GM, ritual spellcasting. It follows the SR5 core book's Magic chapter (S
 Drain, the −2 for sustaining and the attack pipeline for combat spells are automated; the narrative effect of most
 non-combat spells is left to the GM, who sees the hits in the log.
 
+![The Magic tab for a player: tradition, Drain, astral, foci, spirits and spells](images/magic-cockpit.png)
+*The Magic tab for a player: tradition, Drain, astral, foci, spirits and spells.*
+
 ## Who sees what
 
 - **Players** see the Magic tab when one of their characters is awakened (Magic above 0): one cockpit per awakened

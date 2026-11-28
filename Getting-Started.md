@@ -25,6 +25,9 @@ can also make one at any time from **Settings** (*Réglages*).
 
 ## 2. Connect
 
+![The login screen: join as a player or as the GM](images/login.png)
+*The login screen: join as a player or as the GM.*
+
 | Who | Where | How |
 |---|---|---|
 | GM | `http://localhost:3000` | Pick **Gamemaster** (*Maître de jeu*) and type the GM password (`lazarus` on a fresh install — change it in **Settings**) |

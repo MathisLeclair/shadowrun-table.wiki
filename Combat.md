@@ -4,6 +4,9 @@ Shadowrun Table runs SR5 combat end to end: the GM pulls enemies from a ready-ma
 
 ## Bestiary and spawning enemies
 
+![The Bestiary: templates by folder, with their Professional Rating and initiative](images/bestiary.png)
+*The Bestiary: templates by folder, with their Professional Rating and initiative.*
+
 **For the GM.** The **Bestiary** tab holds about 60 NPC templates sorted into folders: the Project Lazarus cast, gangs, corporate security, specialists, critters, IC and spiders, plus the villains of the later acts (the exact list depends on the table's content pack). Pick a template to see its stat block, then:
 
 - **Spawn** (*Faire apparaître*): choose the map, the **Count** and the **Visibility** (**Visible** or **Hidden** (*Caché*)). NPCs appear next to the token you have selected on the map, or in the middle of the map. Each copy is a full NPC with its own sheet, numbered (« Ganger 2 »), marked hostile. Pick **— None (sheets only) —** to create sheets without tokens.
@@ -16,6 +19,9 @@ Grunts follow the SR5 grunt rules: one condition monitor and no Edge.
 
 ## Enemy generator
 
+![The enemy generator: archetype, Professional Rating, options and a live preview](images/enemy-generator.png)
+*The enemy generator: archetype, Professional Rating, options and a live preview.*
+
 **For the GM.** **Create an enemy** (*Créer un ennemi*), in the Bestiary, builds NPCs from an archetype (metahumans or critters) and a **Professional Rating** (*Indice de professionnalisme*) from 0 to 6, following the SR5 NPC rules.
 
 - Choose the archetype, rating, metatype (or random) and whether it is a **Grunt group**; add an optional **Lieutenant** (PR +1, with Edge) on top of the group.
@@ -23,6 +29,9 @@ Grunts follow the SR5 grunt rules: one condition monitor and no Edge.
 - **Add to bestiary** saves the template in the « Generated » (*Générés*) folder; **Spawn on the map** places the NPCs (visible or hidden) and can add them to the combat at once.
 
 ## Initiative tracker
+
+![A fight in progress: the initiative tracker in the dock, the acting runner highlighted on the map](images/combat-gm-map-initiative.png)
+*A fight in progress: the initiative tracker in the dock, the acting runner highlighted on the map.*
 
 The **Initiative** tab of the right dock is the combat tracker. Everyone sees it; players see only the participants they are allowed to see.
 

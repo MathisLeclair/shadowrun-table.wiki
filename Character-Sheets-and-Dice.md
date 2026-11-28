@@ -4,6 +4,9 @@ Every runner and NPC at the table has a full Shadowrun 5 sheet: attributes, skil
 
 ## The sheet
 
+![A player's sheet: attributes, derived values with their book page, condition monitors](images/sheet-summary.png)
+*A player's sheet: attributes, derived values with their book page, condition monitors.*
+
 Players open their character from **My sheet** (*Ma fiche*); the GM sees every sheet in **Characters** (*Personnages*). A sheet is split into tabs:
 
 - **Summary** (*Résumé*) — attributes, limits, initiative, derived values, condition monitors and Edge.
@@ -28,6 +31,9 @@ Augmented attributes show their base value and the bonus, and hovering a derived
 The owner or the GM clicks the portrait to upload a picture. A square crop dialog lets you drag and zoom; the round guide shows how it will look as a map token. **Keep original** uploads the file as is (useful for animated GIFs), and the ✂ button recrops the current portrait.
 
 ## Rolling dice
+
+![Clicking a skill opens the roll: pool, limit, specialization, Push the Limit; the result goes to the log](images/sheet-roll.png)
+*Clicking a skill opens the roll: pool, limit, specialization, Push the Limit; the result goes to the log.*
 
 Click a skill, an attribute or a weapon to open the roll dialog. It shows:
 
@@ -58,6 +64,9 @@ Edge is shown as pips on the summary tab; the owner or the GM clicks them to adj
 - **Refreshing Edge** — the GM's **Rest** (*Repos*) button on the Characters page refreshes the Edge of every active runner and heals their Stun damage.
 
 ### 3D dice and roll effects
+
+![Optional 3D dice](images/dice-3d.png)
+*Optional 3D dice.*
 
 Rolls are thrown as 3D dice on screen, landing on the values the server rolled, followed by a banner with the hits and any glitch. Each browser chooses with the 🎲 button in the log bar whether to see every roll it can see, only its own, or none. A ⚡ button next to it controls the "roll drama" effects: a gold sweep when Edge is used, a flicker for a glitch (more than half the dice show 1, SR5 p. 45) and a heavier effect for a critical glitch. Click cycles all / mine / off; right-click toggles their sound. Users who prefer reduced motion get a simple banner instead.
 

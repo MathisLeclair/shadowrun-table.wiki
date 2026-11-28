@@ -6,6 +6,9 @@ The **enemy generator** for NPCs also lives in the creation code, but it is open
 
 ## The character creator
 
+![The Priority creator: steps on the left, live counters and checks at the top](images/creation-wizard.png)
+*The Priority creator: steps on the left, live counters and checks at the top.*
+
 The creator is in the **Creation** (*Création*) tab, open to the GM and to players (when the GM allows it).
 
 It follows the SR5 Priority system (SR5 p. 62-107): you assign the letters A to E to Metatype, Attributes, Magic/Resonance, Skills and Resources (priority table SR5 p. 65), then work through the steps:
@@ -57,6 +60,9 @@ The same tab shows the GM a queue of submitted characters (**To review**, *À va
 - Settings: **Players can create and submit characters** opens or closes creation for players, and **Extra starting karma** (*Karma de départ supplémentaire*) adds to the 25 creation karma for a more or less heroic campaign.
 
 ## Spending karma
+
+![The Advancement tab: SR5 karma costs per attribute, requests and training in progress](images/advancement.png)
+*The Advancement tab: SR5 karma costs per attribute, requests and training in progress.*
 
 The **Advancement** tab is where runners improve after creation. A player sees their character, available karma and karma reserved by pending requests, and sections for attributes, skills and groups, knowledge and languages, qualities, magic and other advances.
 

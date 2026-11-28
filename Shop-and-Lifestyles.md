@@ -6,6 +6,9 @@ The shop is framed as dealing with a fixer, Cabana (from the *Project Lazarus* c
 
 ## The catalogue
 
+![The shop: the Chummer catalogue by category, availability, price, and an item's stats](images/shop-item.png)
+*The shop: the Chummer catalogue by category, availability, price, and an item's stats.*
+
 Sections: Weapons, Armor, Gear, Cyberware, Bioware, Vehicles & drones, Matrix, Magic, **Lifestyle** (*Train de vie*), plus the upgrade sections **Weapon accessories** (*Accessoires d'arme*), **Armor modifications** (*Modifications d'armure*), **Vehicle modifications** (*Modifications de véhicule*) and **Martial arts** (*Arts martiaux*).
 
 - Search in French or English. Pick an item to see its stats, price, Availability and legality, and a 📖 chip with its book and page.

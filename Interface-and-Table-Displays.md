@@ -11,6 +11,9 @@ Shadowrun Table runs in the browser for everyone: the GM on a laptop, players on
 
 ## Tabs
 
+![The GM screen: main tabs on top, map toolbar, the dock on the right with the log and the dice roller](images/map-gm-view.png)
+*The GM screen: main tabs on top, map toolbar, the dock on the right with the log and the dice roller.*
+
 The top bar shows the tabs your role can use. Some appear only when relevant (a badge counts what is waiting for the GM).
 
 | Tab | Who | What |

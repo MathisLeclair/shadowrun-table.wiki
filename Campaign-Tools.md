@@ -4,6 +4,9 @@ Beyond the dice and the maps, Shadowrun Table helps the GM run a campaign. The *
 
 ## Campaign planning (GM)
 
+![The campaign dashboard: current act, active quests, plot threads, handouts to reveal](images/campaign-dashboard.png)
+*The campaign dashboard: current act, active quests, plot threads, handouts to reveal.*
+
 The **Campaign** tab is GM-only. Its sub-tabs:
 
 - **Dashboard** (*Tableau de bord*): the current act, active quests with phase progress, the next session to prepare, handouts still to reveal, and the runners.
@@ -66,6 +69,9 @@ The **Rules** (*Règles*) tab and the book viewer let everyone read the SR5 rule
 - Each book is downloaded once and kept in your browser's cache. **Clear the book cache** (*Vider le cache des livres*) frees the space.
 
 ## Ambience, music and sound effects
+
+![The Ambience tab: ambience and music channels, scenes and the sound library](images/ambience.png)
+*The Ambience tab: ambience and music channels, scenes and the sound library.*
 
 The **Ambience** tab is for the GM. Players only listen. The first time, a player clicks **Enable sound** once, because browsers block audio until then.
 

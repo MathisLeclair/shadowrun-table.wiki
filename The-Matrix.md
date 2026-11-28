@@ -18,6 +18,9 @@ the GM's call; the app handles the dice and the bookkeeping.
 
 ## The decker cockpit
 
+![The decker cockpit: connection mode, ASDF, programs, Overwatch Score, marks and Matrix actions](images/matrix-cockpit.png)
+*The decker cockpit: connection mode, ASDF, programs, Overwatch Score, marks and Matrix actions.*
+
 ### Connection mode
 
 Choose **Offline**, **AR** (*RA*), **Cold-sim VR** (*RV froide*) or **Hot-sim VR** (*RV chaude*) under
@@ -141,6 +144,9 @@ resistance (SR5 p. 231). Walls and other noise sources are left to the GM.
 ## For the GM: personas, hosts and IC
 
 ### Deckers tab
+
+![The GM's Deckers tab: every persona's Overwatch Score, noise and Matrix damage](images/matrix-gm-deckers.png)
+*The GM's Deckers tab: every persona's Overwatch Score, noise and Matrix damage.*
 
 Every persona at a glance: connection mode, Overwatch Score, marks, damage. You can set the OS, add **+15 min (2D6)**
 in secret, trigger convergence, **Boot out** (*Éjecter*) a decker, reset a persona, or repair a bricked deck. From the **Cockpit** tab you can also give a character an agent. The
