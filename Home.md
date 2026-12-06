@@ -35,7 +35,7 @@ developer docs in [`docs/`](https://github.com/MathisLeclair/shadowrun-table/tre
 | [[Character Creation and Advancement]] | The Priority creator with GM approval, karma spending, training and downtime |
 | [[Shop and Lifestyles]] | The Chummer catalogue, availability, orders, upgrades, lifestyles, homes and the Seattle map |
 | [[Contacts and Social]] | Contacts, fake SINs, opposed social tests and NPC attitudes |
-| [[Campaign Tools]] | Acts, quests, sessions, handouts, notes, rulebook PDFs, ambience and music, the GM assistant |
+| [[Campaign Tools]] | Storylines, acts, quests, sessions, handouts, notes, rulebook PDFs, ambience and music, the GM assistant |
 | [[Quest Packs]] | Ready-made runs in one file: import, export, what a pack holds, packs from your own books |
 | [[Chummer and Foundry Import]] | `.chum5` import, export and update; importing a Foundry VTT world |
 | [[Hosting and Administration]] | Several tables on one server, the admin panel, backups, Docker, the public demo table |

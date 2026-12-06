@@ -15,7 +15,12 @@ Each card shows the pack's kind (**Run** or **Campaign**), its summary, players,
 
 ## Importing a pack
 
-Pick a pack and **Import** (*Importer*). For a run, **Add the quests to** (*Ajouter les quêtes à*) lets you choose:
+Pick a pack and **Import** (*Importer*). **Storyline** (*Trame*) chooses where it goes:
+
+- **The storyline being played**, or
+- **A new storyline** named after the pack, played at once (see [[Campaign Tools#storylines]]). Your current campaign is put away as it is; the characters, Bestiary and maps carry over. This is the way to start a new run after a finished campaign.
+
+Into the storyline being played, for a run, **Add the quests to** (*Ajouter les quêtes à*) lets you choose:
 
 - **The pack's own act(s) (new)** (*Le ou les actes du scénario (nouveaux)*), or
 - one of your existing acts, to slot the run into your campaign.

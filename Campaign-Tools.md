@@ -23,6 +23,24 @@ Story content (campaign text, handouts, names) is written by the GM and is not t
 
 **Quest packs** (*Scénarios prêts à jouer*) import a ready-made run (quests, NPCs, maps, handouts and pictures in one file) or export your own quests: see [[Quest Packs]].
 
+## Storylines
+
+A table can play several campaigns, one after the other, with the same runners: Project Lazarus, then a run from a quest pack, then another. Each is a **storyline** (*trame*). One is played at a time.
+
+- **What belongs to a storyline:** its acts, quests, sessions, plot threads, handouts, news, the relationship board, the GM notes and the player recap.
+- **What belongs to the table:** characters (karma, gear, contacts, history), the Bestiary, maps, the shop and Seattle. They carry over from one storyline to the next.
+
+The table's existing campaign is its first storyline. Manage them in **Campaign → Storylines** (*Trames*):
+
+- **Create** (*Créer*) or **Create and play** (*Créer et jouer*) a new, empty storyline.
+- Rename it, give it a short summary, mark it **Ongoing** or **Finished** (*En cours* / *Terminée*), reorder the list.
+- **Play this storyline** (*Jouer cette trame*) switches to it: the current one is put away exactly as it is, and you can come back to it at any time. Once there are two storylines, a selector next to the **Campaign** title switches too.
+- **Delete** (*Supprimer*) removes a storyline that is not being played, with everything in it, after a confirmation.
+
+A quest pack can be imported straight into a new storyline: see [[Quest Packs]].
+
+**For players:** the **Files** (*Dossiers*) tab shows the storyline being played. Below it, **Earlier storylines** (*Trames précédentes*) keeps, folded, what each earlier storyline gave them: handouts, news and its "story so far". Old clues stay available without mixing with the new run's.
+
 ## Handouts
 
 The GM writes handouts in Markdown with an optional image (upload or paste a link), previews them as a player would see them, and then reveals them to all players or to chosen players. A handout can be hidden again later.
