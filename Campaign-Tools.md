@@ -21,6 +21,8 @@ The **Campaign** tab is GM-only. Its sub-tabs:
 
 Story content (campaign text, handouts, names) is written by the GM and is not translated by the app's language switch.
 
+**Quest packs** (*Scénarios prêts à jouer*) import a ready-made run (quests, NPCs, maps, handouts and pictures in one file) or export your own quests: see [[Quest Packs]].
+
 ## Handouts
 
 The GM writes handouts in Markdown with an optional image (upload or paste a link), previews them as a player would see them, and then reveals them to all players or to chosen players. A handout can be hidden again later.

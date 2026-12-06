@@ -21,6 +21,7 @@
 - [[Shop and Lifestyles]]
 - [[Contacts and Social]]
 - [[Campaign Tools]]
+- [[Quest Packs]]
 
 **Setup**
 - [[Chummer and Foundry Import]]
