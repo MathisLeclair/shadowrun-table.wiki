@@ -25,4 +25,5 @@
 
 **Setup**
 - [[Chummer and Foundry Import]]
+- [[House Rules]]
 - [[Hosting and Administration]]
